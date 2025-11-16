@@ -1,0 +1,24 @@
+*.pkl
+*.pyc
+__pycache__
+*.h5
+filelists/*.txt
+evaluation/test_filelists/lr*.txt
+*.mkv
+*.gif
+*.webm
+*.mp3
+
+# OS files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+*.bak
+*.tmp
+desktop.ini
+*.lnk
+
+# Only exclude very large model files (keep smaller ones)
+# checkpoints/**/*.pt
+# checkpoints/**/*.pth

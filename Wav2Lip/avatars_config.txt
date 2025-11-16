@@ -1,0 +1,7 @@
+# Avatar Configuration
+# Format: Name|Path|Type
+# Type can be 'video' or 'image'
+
+Man (Video)|C:\Users\chris\Downloads\WhatsApp Video 2025-11-16 at 23.56.52_24713fae.mp4|video
+Woman (Image)|C:\Users\chris\Downloads\WhatsApp Image 2025-11-17 at 00.04.38_cb05554d.jpg|image
+
